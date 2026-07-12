@@ -46,7 +46,7 @@ Saathi is a compliance co-pilot that turns SEBI circulars into a plain-English c
 
 ---
 
-## The Demo Script (Hackathon Walkthrough)
+## The User Walkthrough
 
 ### 1. The Onboarding (Zero Learning Curve)
 - Open `http://localhost:3000`. You'll see the onboarding wizard.
